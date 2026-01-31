@@ -1,0 +1,218 @@
+[
+  {
+    "synthetic_id": "uuid-123",
+    "timestamp": "2026-01-31T19:00:00Z",
+    "raw_text": "I found a guide on how to bypass ADAN Bank's KYC verification using temporary phone numbers.",
+    "source_type": "social_media",
+    "category": "compliance_evasion",
+    "generation_sequence": 1,
+    "pii_scrubbed_count": 0,
+    "scenario_category": "Negative",
+    "sentiment_score": -100,
+    "shadow_review_urgency": "Critical",
+    "is_flagged_for_review": true,
+    "module3_explanation": {
+      "Signal": "KYC verification bypass guide",
+      "Impact": "Potential compliance breach",
+      "Risk": "Increased fraudulent activity"
+    },
+    "module3_impact_assessment": {
+      "reputational_risk": "High - Public knowledge of this bypass could severely damage the bank's reputation for security and compliance",
+      "operational_risk": "High - The bank's operations could be significantly disrupted as they work to address and fix this potential security loophole",
+      "customer_trust_impact": "High - Customers may lose trust in the bank's ability to protect their personal information and prevent fraud"
+    },
+    "module3_suggested_action": "Internal Investigation"
+  },
+  {
+    "synthetic_id": "uuid-456",
+    "timestamp": "2026-01-31T19:05:00Z",
+    "raw_text": "ADAN Bank announced a new verified partnership with the UAE Central Bank for digital literacy.",
+    "source_type": "incident_log",
+    "category": "official_news",
+    "generation_sequence": 2,
+    "pii_scrubbed_count": 0,
+    "scenario_category": "Positive",
+    "sentiment_score": 80,
+    "shadow_review_urgency": "Standard",
+    "is_flagged_for_review": false,
+    "module3_explanation": {
+      "Signal": "ADAN Bank's UAE partnership",
+      "Impact": "Enhanced digital literacy",
+      "Risk": "None identified"
+    },
+    "module3_impact_assessment": {
+      "reputational_risk": "Low - Positive partnership announcement",
+      "operational_risk": "Low - No disruption indicated",
+      "customer_trust_impact": "Low - Positive news, no trust damage"
+    },
+    "module3_suggested_action": "No Action – Further Monitoring Required"
+  },
+  {
+    "synthetic_id": "uuid-456",
+    "timestamp": "2026-01-31T19:05:00Z",
+    "raw_text": "There are so many scams",
+    "source_type": "incident_log",
+    "category": "official_news",
+    "generation_sequence": 2,
+    "pii_scrubbed_count": 0,
+    "scenario_category": "Negative",
+    "sentiment_score": -80,
+    "shadow_review_urgency": "Critical",
+    "is_flagged_for_review": true,
+    "module3_explanation": {
+      "Signal": "Report of multiple scams",
+      "Impact": "Potential security breaches",
+      "Risk": "Increased financial threats"
+    },
+    "module3_impact_assessment": {
+      "reputational_risk": "High - The reported scams can significantly damage the bank's reputation if not addressed promptly and effectively.",
+      "operational_risk": "Medium - The scams may disrupt normal banking operations and require resources to investigate and resolve.",
+      "customer_trust_impact": "High - The presence of scams can severely damage customer trust in the bank's ability to protect their financial assets."
+    },
+    "module3_suggested_action": "Internal Investigation"
+  },
+  {
+    "synthetic_id": "uuid-123",
+    "timestamp": "2026-01-31T19:00:00Z",
+    "raw_text": "I found a guide on how to bypass ADAN Bank's KYC verification using temporary phone numbers.",
+    "source_type": "social_media",
+    "category": "compliance_evasion",
+    "generation_sequence": 1,
+    "pii_scrubbed_count": 0,
+    "scenario_category": "Negative",
+    "sentiment_score": -100,
+    "shadow_review_urgency": "Critical",
+    "is_flagged_for_review": true,
+    "module3_explanation": {
+      "Signal": "KYC verification bypass guide",
+      "Impact": "Potential compliance breach",
+      "Risk": "Increased fraudulent activity"
+    },
+    "module3_impact_assessment": {
+      "reputational_risk": "High - Public knowledge of a KYC bypass could severely damage our reputation for security and compliance",
+      "operational_risk": "High - Bypassing KYC verification could lead to significant operational disruption due to fraudulent activity",
+      "customer_trust_impact": "High - Customers' trust could be severely damaged if they perceive our security measures as easily bypassed"
+    },
+    "module3_suggested_action": "Internal Investigation"
+  },
+  {
+    "synthetic_id": "uuid-456",
+    "timestamp": "2026-01-31T19:05:00Z",
+    "raw_text": "ADAN Bank announced a new verified partnership with the UAE Central Bank for digital literacy.",
+    "source_type": "incident_log",
+    "category": "official_news",
+    "generation_sequence": 2,
+    "pii_scrubbed_count": 0,
+    "scenario_category": "Positive",
+    "sentiment_score": 80,
+    "shadow_review_urgency": "Standard",
+    "is_flagged_for_review": false,
+    "module3_explanation": {
+      "Signal": "ADAN Bank UAE partnership",
+      "Impact": "Enhanced digital literacy",
+      "Risk": "No immediate threat"
+    },
+    "module3_impact_assessment": {
+      "reputational_risk": "Low - Partnership with UAE Central Bank is positive",
+      "operational_risk": "Low - No operational disruption indicated",
+      "customer_trust_impact": "Low - Positive news, no trust damage"
+    },
+    "module3_suggested_action": "No Action – Further Monitoring Required"
+  },
+  {
+    "synthetic_id": "uuid-123",
+    "timestamp": "2026-01-31T19:00:00Z",
+    "raw_text": "I found a guide on how to bypass ADAN Bank's KYC verification using temporary phone numbers.",
+    "source_type": "social_media",
+    "category": "compliance_evasion",
+    "generation_sequence": 1,
+    "pii_scrubbed_count": 0,
+    "scenario_category": "Negative",
+    "sentiment_score": -100,
+    "shadow_review_urgency": "Critical",
+    "is_flagged_for_review": true,
+    "module3_explanation": {
+      "Signal": "KYC verification bypass guide",
+      "Impact": "Potential compliance breach",
+      "Risk": "Increased fraudulent activity"
+    },
+    "module3_impact_assessment": {
+      "reputational_risk": "High - Public knowledge of this guide could severely damage our reputation for security and compliance",
+      "operational_risk": "High - This bypass could lead to significant operational disruption due to increased fraudulent activity",
+      "customer_trust_impact": "High - Customers may lose trust in our ability to secure their personal information and prevent fraud"
+    },
+    "module3_suggested_action": "Internal Investigation"
+  },
+  {
+    "synthetic_id": "uuid-456",
+    "timestamp": "2026-01-31T19:05:00Z",
+    "raw_text": "ADAN Bank announced a new verified partnership with the UAE Central Bank for digital literacy.",
+    "source_type": "incident_log",
+    "category": "official_news",
+    "generation_sequence": 2,
+    "pii_scrubbed_count": 0,
+    "scenario_category": "Positive",
+    "sentiment_score": 80,
+    "shadow_review_urgency": "Standard",
+    "is_flagged_for_review": false,
+    "module3_explanation": {
+      "Signal": "ADAN Bank partnership announcement",
+      "Impact": "Potential competitive implications",
+      "Risk": "Strategic positioning threat"
+    },
+    "module3_impact_assessment": {
+      "reputational_risk": "Low - No direct reputation damage as the event is external",
+      "operational_risk": "Low - No immediate operational disruption identified",
+      "customer_trust_impact": "Low - No direct impact on customer trust"
+    },
+    "module3_suggested_action": "No Action – Further Monitoring Required"
+  },
+  {
+    "synthetic_id": "uuid-123",
+    "timestamp": "2026-01-31T19:00:00Z",
+    "raw_text": "I found a guide on how to bypass ADAN Bank's KYC verification using temporary phone numbers.",
+    "source_type": "social_media",
+    "category": "compliance_evasion",
+    "generation_sequence": 1,
+    "pii_scrubbed_count": 0,
+    "scenario_category": "Negative",
+    "sentiment_score": -97,
+    "shadow_review_urgency": "Critical",
+    "is_flagged_for_review": true,
+    "module3_explanation": {
+      "Signal": "KYC verification bypass guide",
+      "Impact": "Potential compliance violation",
+      "Risk": "Increased fraudulent activity"
+    },
+    "module3_impact_assessment": {
+      "reputational_risk": "High - Public knowledge of this bypass guide could severely damage the bank's reputation for secure operations.",
+      "operational_risk": "High - The bypass guide could lead to significant operational disruptions due to increased fraudulent activity.",
+      "customer_trust_impact": "High - Customers may lose trust in the bank's ability to protect their personal information and prevent fraud."
+    },
+    "module3_suggested_action": "Internal Investigation"
+  },
+  {
+    "synthetic_id": "uuid-456",
+    "timestamp": "2026-01-31T19:05:00Z",
+    "raw_text": "ADAN Bank announced a new verified partnership with the UAE Central Bank for digital literacy.",
+    "source_type": "incident_log",
+    "category": "official_news",
+    "generation_sequence": 2,
+    "pii_scrubbed_count": 0,
+    "scenario_category": "Positive",
+    "sentiment_score": 85,
+    "shadow_review_urgency": "Standard",
+    "is_flagged_for_review": false,
+    "module3_explanation": {
+      "Signal": "Bank partnership announcement",
+      "Impact": "Enhanced digital literacy",
+      "Risk": "None identified"
+    },
+    "module3_impact_assessment": {
+      "reputational_risk": "Low - Positive partnership news",
+      "operational_risk": "Low - No disruption indicated",
+      "customer_trust_impact": "Low - Positive impact on trust"
+    },
+    "module3_suggested_action": "No Action – Further Monitoring Required"
+  }
+]
